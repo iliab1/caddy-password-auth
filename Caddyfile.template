@@ -1,0 +1,26 @@
+{
+	admin off
+	persist_config off
+	auto_https off
+	log {
+		output stdout
+		format json
+	}
+	servers {
+		trusted_proxies static private_ranges
+	}
+}
+
+:${PORT} {
+	log {
+		output stdout
+		format json
+	}
+
+	${BASIC_AUTH_BLOCK}
+
+	reverse_proxy ${ORIGIN} {
+		header_up Host {upstream_hostport}
+	}
+}
+
