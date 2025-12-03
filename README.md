@@ -1,5 +1,7 @@
 # Railway Caddy Password Auth
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/caddy-password-auth?referralCode=AmDWMX&utm_medium=integration&utm_source=template&utm_campaign=generic)
+
 A lightweight Caddy reverse proxy with HTTP Basic Authentication for Railway.
 
 ## Environment Variables
